@@ -1,0 +1,18 @@
+# Planning
+
+## Goal
+
+1. Write an `encrypt` function that takes two inputs, the message and the key, and returns the encrypted message.
+2. Write a `decrypt` function that does the reverse: it takes the encrypted message and the key, and returns the original message.
+
+## Step-by-step idea
+
+1. Store each row of the Vigenère table as a vector, A–Z.
+2. a. Write a function that converts a string into a `std::vector<int>`, turning each letter into its value 0–25 (A = 0, Z = 25).
+   b. Write a function that takes two strings as input: the message and the key.
+3. For each key letter, look up the corresponding row in the table.
+4. *(to be continued)*
+
+## Later: compare with the standard approach
+
+Compare my table approach with the formula `(message letter + key letter) % 26`, which works without a table.
